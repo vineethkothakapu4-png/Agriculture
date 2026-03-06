@@ -1,0 +1,5 @@
+{
+  "name": "AgroGuard AI",
+  "description": "Advanced AI-powered crop disease detection and agricultural guidance platform for modern farmers.",
+  "requestFramePermissions": ["camera"]
+}

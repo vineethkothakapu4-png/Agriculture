@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Instrument+Serif:italic&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", serif;
+  
+  --color-agri-green: #2D5A27;
+  --color-agri-light: #F0F4EF;
+  --color-agri-accent: #88B04B;
+}
+
+@layer base {
+  body {
+    @apply bg-agri-light text-slate-900 antialiased;
+  }
+  p {
+    @apply text-base;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
+}
+
+.nav-link {
+  @apply text-sm font-medium text-black hover:text-agri-green transition-colors cursor-pointer;
+}
+
+/* Google Translate Styling */
+.goog-te-banner-frame.skiptranslate {
+  display: none !important;
+}
+
+body {
+  top: 0px !important;
+}
+
+#google_translate_element, #google_translate_element_mobile {
+  @apply mr-2;
+}
+
+.goog-logo-link {
+  display: none !important;
+}
+
+.goog-te-gadget {
+  color: transparent !important;
+}
+
+.goog-te-gadget span {
+  display: none !important;
+}
+
+.goog-te-gadget-simple {
+  @apply !bg-white !border !border-slate-200 !rounded-lg !px-3 !py-1 !flex !items-center !gap-1 !text-sm !font-medium !text-black hover:!border-agri-green transition-all !cursor-pointer shadow-sm;
+}
+
+.goog-te-gadget-simple img {
+  @apply !hidden;
+}
+
+.goog-te-menu-value span {
+  @apply !text-black !font-medium;
+}
+
+.goog-te-menu-value span:nth-child(3) {
+  @apply !hidden;
+}
+
+.goog-te-menu-value span:nth-child(5) {
+  @apply !text-black/40 !ml-1;
+}
